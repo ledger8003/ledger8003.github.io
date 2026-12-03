@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中国青年gay打桩_青年创作者影像平台_原创社区视频</title>
+<meta name="description" content="中国青年gay打桩官方网站，面向青年创作者与企业的原创视频内容平台，持续运营高品质内容生态，记录真实、多元、有力量的青年影像。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111a2b'/%3E%3Cpath d='M18 22h28v6H18zm0 12h20v6H18z' fill='%2334d399'/%3E%3Ccircle cx='46' cy='44' r='7' fill='%23f59e0b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0d1220;
+  --panel:#141c2e;
+  --panel2:#1a2438;
+  --line:#26324a;
+  --text:#e8edf7;
+  --muted:#9aa8c2;
+  --acc:#34d399;
+  --acc2:#fbbf24;
+  --acc3:#60a5fa;
+  --radius:16px;
+  --head-h:64px;
+  --bar-h:38px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head-h) + var(--bar-h) + 12px)}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:radial-gradient(1200px 600px at 85% -10%,#16213a 0%,transparent 60%),var(--bg);
+  color:var(--text);line-height:1.75;font-size:15px;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,calc(100% - 40px));margin:0 auto}
+/* 吸顶 */
+.sticky-zone{position:sticky;top:0;z-index:60}
+.announce{
+  height:var(--bar-h);display:flex;align-items:center;
+  background:linear-gradient(90deg,#123a2c,#14294a 60%,#3a2c12);
+  border-bottom:1px solid rgba(255,255,255,.06);
+  font-size:12.5px;color:#cfe6dc;
+}
+.announce .wrap{display:flex;align-items:center;gap:10px;overflow:hidden;white-space:nowrap}
+.announce b{color:var(--acc);font-weight:700;letter-spacing:.5px}
+.announce .dot{width:6px;height:6px;border-radius:50%;background:var(--acc2);flex:none;box-shadow:0 0 8px var(--acc2)}
+.announce .txt{overflow:hidden;text-overflow:ellipsis}
+header.site{
+  height:var(--head-h);background:rgba(13,18,32,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+header.site .wrap{height:100%;display:flex;align-items:center;gap:18px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:17px;letter-spacing:.4px;flex:none}
+.logo .mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#34d399,#2563eb);display:grid;place-items:center;font-size:14px;color:#04120c}
+.logo span.sub{font-size:11px;color:var(--muted);font-weight:500;letter-spacing:1px;display:block;line-height:1}
+nav.main{display:flex;gap:4px;margin-left:8px;flex:1}
+nav.main a{padding:7px 12px;border-radius:9px;font-size:14px;color:var(--muted);transition:.2s}
+nav.main a:hover{color:var(--text);background:#1c273e}
+.search{position:relative;flex:none;width:230px}
+.search input{
+  width:100%;height:36px;border-radius:10px;border:1px solid var(--line);
+  background:#101828;color:var(--text);padding:0 34px 0 12px;font-size:13px;outline:none;
+}
+.search input:focus{border-color:var(--acc)}
+.search .ico{position:absolute;right:10px;top:8px;color:var(--muted);font-size:14px}
+.search-tip{
+  position:absolute;top:42px;left:0;right:0;background:var(--panel2);border:1px solid var(--line);
+  border-radius:12px;padding:8px;font-size:12.5px;color:var(--muted);display:none;
+}
+.search-tip.show{display:block}
+.search-tip p{padding:5px 8px;border-radius:7px}
+.search-tip p:hover{background:#243149;color:var(--text)}
+.burger{display:none;font-size:22px;flex:none}
+.mobile-nav{display:none;padding:8px 0 16px;border-top:1px solid var(--line);background:#0f1626}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:10px 4px;font-size:14.5px;color:var(--muted);border-bottom:1px dashed #1e2a42}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;padding:9px 18px;border-radius:11px;
+  font-size:13.5px;font-weight:600;transition:.2s;border:1px solid transparent;
+}
+.btn.primary{background:linear-gradient(135deg,#34d399,#0ea5e9);color:#04121a}
+.btn.primary:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.btn.ghost{border-color:var(--line);color:var(--text);background:#131c2d}
+.btn.ghost:hover{border-color:var(--acc);color:var(--acc)}
+section.h2-wrap{margin-top:56px}
+h2{font-size:23px;font-weight:800;letter-spacing:.3px;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:5px;height:20px;border-radius:3px;background:linear-gradient(180deg,var(--acc),var(--acc3))}
+h2 small{font-size:12px;color:var(--muted);font-weight:500;letter-spacing:1px}
+h3{font-size:16.5px;font-weight:700;margin-bottom:6px}
+.lead{color:var(--muted);font-size:14px;margin-top:8px;max-width:760px}
+.kw{color:var(--acc);font-weight:600}
+.muted{color:var(--muted)}
+/* 首屏 左文右侧大图 5:5 */
+.hero{padding-top:38px}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:1.5px;color:var(--acc);border:1px solid #1f4d3c;background:#0f2a21;padding:5px 12px;border-radius:30px}
+h1{font-size:40px;line-height:1.25;font-weight:900;letter-spacing:.5px;margin:18px 0 14px;background:linear-gradient(120deg,#fff 30%,#9fe8c8 70%,#8fc3ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.intro{color:#c3cddd;font-size:14.5px;line-height:1.9}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px;border-top:1px solid var(--line);padding-top:20px}
+.stats div .n{font-size:25px;font-weight:900;color:var(--acc);letter-spacing:.5px}
+.stats div .l{font-size:12px;color:var(--muted);margin-top:2px}
+.hero-art{position:relative;border-radius:22px;overflow:hidden;border:1px solid #25344f;box-shadow:0 30px 70px -30px #000}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-art .cap{position:absolute;left:14px;bottom:14px;background:rgba(8,14,24,.78);border:1px solid #2b3a55;backdrop-filter:blur(6px);padding:8px 13px;border-radius:11px;font-size:12px;color:#cfe0f6}
+/* 视频重点大图 */
+.focus-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:22px;margin-top:22px;align-items:start}
+.focus-main{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s}
+.focus-main:hover{transform:translateY(-3px);border-color:#2d4a6b}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-main .body{padding:16px 18px 18px}
+.tag{display:inline-block;font-size:11px;padding:2px 9px;border-radius:20px;background:#132a22;color:var(--acc);border:1px solid #1d4436;margin:0 6px 8px 0}
+.tag.b{background:#1a2436;color:var(--acc3);border-color:#28395a}
+.tag.y{background:#2a2314;color:var(--acc2);border-color:#4a3c1b}
+.meta{font-size:12px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.act{font-size:12px;padding:5px 11px;border-radius:9px;border:1px solid var(--line);background:#131c2d;color:var(--muted);transition:.18s}
+.act:hover{border-color:var(--acc);color:var(--acc)}
+.act.on{color:var(--acc2);border-color:#57451c;background:#241f11}
+/* 文字列表视频 */
+.vlist{display:flex;flex-direction:column;gap:11px;margin-top:22px}
+.vrow{
+  display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:start;
+  background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:13px 16px;transition:.2s;
+}
+.vrow:hover{border-color:#2d4a6b;background:var(--panel2)}
+.vrow .idx{font-size:16px;font-weight:900;color:#31415f;padding-top:2px}
+.vrow h3{font-size:15px;margin-bottom:3px}
+.vrow p{font-size:12.8px;color:var(--muted);line-height:1.65}
+.vrow .right{text-align:right;font-size:11.5px;color:var(--muted);white-space:nowrap;min-width:86px}
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.topic{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px;transition:.22s;display:flex;flex-direction:column}
+.topic:hover{transform:translateY(-3px);border-color:#2d4a6b}
+.topic img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:11px;margin-bottom:13px}
+.status{font-size:11px;color:var(--acc2);border:1px solid #4a3c1b;background:#241f11;padding:2px 9px;border-radius:20px;display:inline-block;margin-bottom:8px}
+.topic ul{list-style:none;margin-top:10px;font-size:12.8px;color:var(--muted);display:flex;flex-direction:column;gap:7px}
+.topic ul li{padding-left:14px;position:relative}
+.topic ul li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;border-radius:50%;background:var(--acc3)}
+/* 作者 双列简介 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.author{display:grid;grid-template-columns:auto 1fr;gap:15px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px;transition:.2s}
+.author:hover{border-color:#2d4a6b;background:var(--panel2)}
+.avatar{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-weight:900;font-size:19px;color:#08131f;flex:none}
+.author .name{font-size:15.5px;font-weight:700;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author .name em{font-style:normal;font-size:10.5px;color:var(--acc2);border:1px solid #4a3c1b;background:#241f11;padding:1px 7px;border-radius:20px}
+.author .field{font-size:12px;color:var(--acc);margin:2px 0 6px}
+.author p{font-size:12.8px;color:var(--muted);line-height:1.7}
+.author .nums{font-size:11.5px;color:var(--muted);margin-top:7px;display:flex;gap:14px}
+.author .nums b{color:var(--text)}
+/* 评论 引用摘录 */
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.quote{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--acc3);border-radius:12px;padding:16px 18px}
+.quote p{font-size:13.4px;color:#cbd5e5;line-height:1.8}
+.quote .from{font-size:11.5px;color:var(--muted);margin-top:9px;display:flex;justify-content:space-between;gap:8px}
+/* 数据榜单 */
+.rank-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.rank{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.rank h3{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.rank h3 .m{font-size:11px;color:var(--muted);font-weight:400}
+.rank ol{list-style:none;display:flex;flex-direction:column;gap:10px}
+.rank ol li{display:grid;grid-template-columns:24px 1fr auto;gap:10px;align-items:center;font-size:13px;padding-bottom:10px;border-bottom:1px dashed #1f2a40}
+.rank ol li:last-child{border-bottom:none;padding-bottom:0}
+.rank .no{font-weight:900;color:#43557a}
+.rank .no.top{color:var(--acc2)}
+.rank .bar{height:5px;border-radius:4px;background:#1d2740;overflow:hidden;margin-top:5px}
+.rank .bar i{display:block;height:100%;background:linear-gradient(90deg,#34d399,#60a5fa)}
+/* 动态 */
+.news{display:flex;flex-direction:column;gap:0;margin-top:20px;border-left:2px solid #22304a;padding-left:22px}
+.news li{list-style:none;position:relative;padding-bottom:20px}
+.news li::before{content:"";position:absolute;left:-28px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px #0f2a21}
+.news .date{font-size:11.5px;color:var(--acc3);letter-spacing:.5px}
+.news h3{font-size:14.5px;margin:2px 0 3px}
+.news p{font-size:12.8px;color:var(--muted)}
+/* FAQ */
+.faq{margin-top:20px;display:flex;flex-direction:column;gap:10px}
+details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+details summary{cursor:pointer;font-size:14px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--acc);font-size:17px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.8}
+/* 关键词解析 */
+.analysis{background:linear-gradient(180deg,#111a2b,#0e1626);border:1px solid var(--line);border-radius:20px;padding:30px;margin-top:22px}
+.analysis h3{margin-top:20px;color:#dce7f7}
+.analysis h3:first-of-type{margin-top:6px}
+.analysis p{font-size:13.8px;color:#b6c2d6;line-height:1.95;margin-top:8px}
+/* 合作墙 */
+.partners{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.partners span{border:1px solid var(--line);background:#131c2d;color:var(--muted);font-size:12.5px;padding:8px 16px;border-radius:10px;transition:.2s}
+.partners span:hover{color:var(--acc);border-color:var(--acc)}
+/* 页脚 */
+footer{margin-top:64px;border-top:1px solid var(--line);background:#0a101c;padding:38px 0 26px}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:28px}
+.foot-grid h4{font-size:13px;letter-spacing:1px;color:#c6d2e6;margin-bottom:10px}
+.foot-grid p,.foot-grid a{font-size:12.5px;color:var(--muted);display:block;line-height:2}
+.foot-grid a:hover{color:var(--acc)}
+.copy{margin-top:28px;border-top:1px solid #18223a;padding-top:16px;font-size:12px;color:#6d7c97;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+/* 弹窗 toast */
+.modal-mask{position:fixed;inset:0;background:rgba(4,8,16,.72);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;z-index:120;padding:20px}
+.modal-mask.show{display:flex}
+.modal{background:var(--panel2);border:1px solid var(--line);border-radius:18px;max-width:520px;width:100%;padding:24px;position:relative}
+.modal h3{font-size:17px;margin-bottom:8px}
+.modal p{font-size:13.5px;color:var(--muted);line-height:1.8}
+.modal .close{position:absolute;right:14px;top:10px;font-size:20px;color:var(--muted)}
+.modal input,.modal textarea{width:100%;margin-top:10px;background:#101828;border:1px solid var(--line);border-radius:10px;color:var(--text);padding:10px 12px;font-size:13px;outline:none;font-family:inherit}
+.modal textarea{resize:vertical;min-height:80px}
+.modal .btn{margin-top:14px}
+.toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%) translateY(20px);background:#132d24;border:1px solid #2a5c49;color:#bdf0da;font-size:13px;padding:10px 20px;border-radius:12px;opacity:0;transition:.3s;z-index:200;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#toTop{position:fixed;right:22px;bottom:26px;width:42px;height:42px;border-radius:12px;background:#16213a;border:1px solid var(--line);color:var(--acc);font-size:18px;display:none;place-items:center;z-index:90}
+#toTop.show{display:grid}
+@media(max-width:960px){
+  nav.main,.search{display:none}
+  .burger{display:block}
+  .hero-grid,.focus-grid,.rank-grid,.author-grid,.quotes,.topic-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  h1{font-size:31px}
+  .analysis{padding:22px}
+}
+@media(max-width:560px){
+  .foot-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .vrow{grid-template-columns:1fr}
+  .vrow .right{text-align:left}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-zone">
+  <div class="announce">
+    <div class="wrap">
+      <span class="dot"></span>
+      <b>官方发布</b>
+      <span class="txt">青年影像企划《打桩·第一季》上线 · 新增 12 部原创短片 · 创作者扶持计划第 3 期报名开启 · 高清正版片库同步更新</span>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap">
+      <a class="logo" href="#top">
+        <span class="mark">桩</span>
+        <span>打桩影像<span class="sub">DZ VIDEO</span></span>
+      </a>
+      <nav class="main">
+        <a href="#videos">视频精选</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#analysis">关键词解析</a>
+        <a href="#rank">榜单</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="search">
+        <input id="searchInput" type="text" placeholder="搜索创作者、专题或关键词" aria-label="站内搜索">
+        <span class="ico">⌕</span>
+        <div class="search-tip" id="searchTip"></div>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航">☰</button>
+      <a class="btn primary" href="#contact" style="flex:none">投稿入口</a>
+    </div>
+    <div class="wrap mobile-nav" id="mobileNav">
+      <a href="#videos">视频精选</a>
+      <a href="#topics">专题企划</a>
+      <a href="#authors">创作者</a>
+      <a href="#analysis">关键词解析</a>
+      <a href="#rank">榜单</a>
+      <a href="#news">企业动态</a>
+      <a href="#faq">帮助与联系</a>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-badge">◎ 品牌官网 · 中国青年影像内容平台</span>
+        <h1>中国青年gay打桩</h1>
+        <p class="intro">作为深耕青年影像垂直领域的<b>官方网站</b>，打桩影像致力于以真实、多元、有力量的内容生态，记录中国青年的日常与创造。我们连接创作者与企业，让每一段被看见的生活，都成为值得信赖的<b>精品内容</b>。这里是青年表达的官方发布阵地，也是持续运营的原创社区。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#videos">观看精选视频</a>
+          <a class="btn ghost" href="#authors">认识创作者</a>
+          <button class="btn ghost" id="shareBtn">分享本站</button>
+        </div>
+        <div class="stats">
+          <div><div class="n" data-count="12800">12,800+</div><div class="l">原创视频作品</div></div>
+          <div><div class="n" data-count="460">460+</div><div class="l">签约创作者</div></div>
+          <div><div class="n" data-count="9800">9,800万</div><div class="l">累计播放量</div></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230f1d33'/%3E%3Cstop offset='1' stop-color='%23193834'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='600' fill='url(%23g1)'/%3E%3Ccircle cx='610' cy='150' r='110' fill='%2334d399' opacity='0.18'/%3E%3Ccircle cx='180' cy='470' r='140' fill='%2360a5fa' opacity='0.14'/%3E%3Crect x='90' y='360' width='620' height='150' rx='18' fill='%23111f36' stroke='%232c4a63'/%3E%3Crect x='110' y='384' width='250' height='14' rx='7' fill='%2334d399' opacity='0.8'/%3E%3Crect x='110' y='412' width='420' height='10' rx='5' fill='%232c4a63'/%3E%3Crect x='110' y='434' width='360' height='10' rx='5' fill='%232c4a63'/%3E%3Crect x='110' y='456' width='300' height='10' rx='5' fill='%232c4a63'/%3E%3Ccircle cx='650' cy='440' r='34' fill='%23fbbf24' opacity='0.9'/%3E%3Cpath d='M642 430l22 10-22 10z' fill='%230d1220'/%3E%3Cpath d='M140 120h120v8H140zm0 26h80v8h-80z' fill='%2393a9c8'/%3E%3Crect x='120' y='190' width='120' height='80' rx='10' fill='%231a2b45' stroke='%23315a7a'/%3E%3C/svg%3E" alt="中国青年gay打桩品牌官网首屏主视觉：夜色调影像工作室与播放界面" width="800" height="600">
+        <span class="cap">打桩影像 · 官方主视觉</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频精选 -->
+  <section class="wrap h2-wrap" id="videos">
+    <h2>视频精选 <small>FEATURED VIDEO</small></h2>
+    <p class="lead">中国青年gay打桩每周精选原创作品，覆盖城市探索、创作幕后与人物访谈。所有内容均为<b>正版高清</b>，支持官方渠道观看与分享。</p>
+
+    <div class="focus-grid">
+      <article class="focus-main">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%2310192c'/%3E%3Crect x='0' y='300' width='800' height='150' fill='%230c1524'/%3E%3Ccircle cx='400' cy='150' r='58' fill='%2334d399' opacity='0.2'/%3E%3Cpath d='M382 128l44 22-44 22z' fill='%2334d399'/%3E%3Crect x='120' y='330' width='180' height='70' rx='10' fill='%231b2a44' stroke='%232f4a6a'/%3E%3Crect x='330' y='330' width='180' height='70' rx='10' fill='%231b2a44' stroke='%232f4a6a'/%3E%3Crect x='540' y='330' width='180' height='70' rx='10' fill='%231b2a44' stroke='%232f4a6a'/%3E%3Crect x='140' y='352' width='90' height='8' rx='4' fill='%2334d399' opacity='0.7'/%3E%3Crect x='350' y='352' width='70' height='8' rx='4' fill='%2360a5fa' opacity='0.7'/%3E%3Crect x='560' y='352' width='100' height='8' rx='4' fill='%23fbbf24' opacity='0.7'/%3E%3C/svg%3E" alt="城市夜行纪录短片《打桩·凌晨四点》封面：夜色中的街灯与摄影机取景框" width="800" height="450">
+        <div class="body">
+          <span class="tag">重点推荐</span><span class="tag b">城市探索</span><span class="tag y">高清原创</span>
+          <h3>打桩·凌晨四点：一群青年如何用镜头记录城市醒来的样子</h3>
+          <p class="muted" style="font-size:13px">跟拍三位青年摄影师从深夜到清晨的街头，记录环卫工、早市摊主与第一班地铁的乘客。没有脚本，只有耐心等待与真实对话。</p>
+          <div class="meta"><span>作者：夜航船</span><span>播放 128.6 万</span><span>点赞 4.2 万</span><span>收藏 1.8 万</span></div>
+          <div class="actions">
+            <button class="act" data-like>♡ 点赞</button>
+            <button class="act" data-fav>☆ 收藏</button>
+            <button class="act" data-comment>评论</button>
+            <button class="act" data-copy>复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <div>
+        <div class="vlist" style="margin-top:0">
+          <article class="vrow">
+            <div class="idx">02</div>
+            <div>
+              <h3>十分钟看懂打桩影像的选题流程</h3>
+              <p>从灵感卡片到分镜脚本，主创团队完整展示一次真实提案会，含被否掉的三个方案。</p>
+              <div class="meta"><span>创作幕后</span><span>作者：白板笔记</span><span>播放 42.3 万</span></div>
+            </div>
+            <div class="right"><button class="act" data-fav>☆ 收藏</button></div>
+          </article>
+          <article class="vrow">
+            <div class="idx">03</div>
+            <div>
+              <h3>对话：在小城市做影像，能不能活得下去</h3>
+              <p>两位返乡创作者谈团队、接单、设备与房租，算一笔真实的账。</p>
+              <div class="meta"><span>人物访谈</span><span>作者：山南</span><span>播放 36.9 万</span></div>
+            </div>
+            <div class="right"><button class="act" data-fav>☆ 收藏</button></div>
+          </article>
+          <article class="vrow">
+            <div class="idx">04</div>
+            <div>
+              <h3>手持稳定器到手机的六种低成本运镜</h3>
+              <p>适合入门创作者的实操教学，含室内外对照演示与失败案例复盘。</p>
+              <div class="meta"><span>实用技巧</span><span>作者：镜面反射</span><span>播放 58.1 万</span></div>
+            </div>
+            <div class="right"><button class="act" data-fav>☆ 收藏</button></div>
+          </article>
+          <article class="vrow">
+            <div class="idx">05</div>
+            <div>
+              <h3>在老城区住七天：一条巷子的清晨与深夜</h3>
+              <p>慢节奏治愈影像，记录早点铺、修表摊与巷口那只总在晒太阳的猫。</p>
+              <div class="meta"><span>治愈影像</span><span>作者：慢半拍</span><span>播放 27.4 万</span></div>
+            </div>
+            <div class="right"><button class="act" data-fav>☆ 收藏</button></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="wrap h2-wrap" id="topics">
+    <h2>专题企划 <small>SPECIAL PROJECTS</small></h2>
+    <p class="lead">围绕中国青年gay打桩的年度主题，我们以专题形式持续运营，让分散的短片彼此连接，形成可回看的内容生态。</p>
+    <div class="topic-grid">
+      <article class="topic">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%23122033'/%3E%3Cpath d='M0 300 Q160 220 320 300 T640 300 V400 H0z' fill='%231b3a4d'/%3E%3Ccircle cx='520' cy='100' r='46' fill='%23fbbf24' opacity='0.45'/%3E%3Crect x='70' y='90' width='180' height='12' rx='6' fill='%2334d399'/%3E%3Crect x='70' y='122' width='120' height='9' rx='4' fill='%232f4a6a'/%3E%3Crect x='70' y='146' width='150' height='9' rx='4' fill='%232f4a6a'/%3E%3C/svg%3E" alt="专题《打桩·第一季》海报：黄昏地平线与打桩计划标题排版" width="640" height="400">
+        <span class="status">更新中 · 已完成 8/12 集</span>
+        <h3>打桩·第一季</h3>
+        <p class="muted" style="font-size:13px">十二位青年创作者，十二个被打桩机般的坚持钉进生活的故事。</p>
+        <ul>
+          <li>第 08 集：把旧厂房改成放映厅的三个年轻人</li>
+          <li>第 07 集：一个县城乐队的十年排练室</li>
+          <li>第 06 集：雨夜送外卖的短视频作者</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%230f1e2c'/%3E%3Crect x='60' y='60' width='240' height='280' rx='14' fill='%231a2b45' stroke='%23315678'/%3E%3Crect x='340' y='100' width='240' height='200' rx='14' fill='%231a2b45' stroke='%23315678'/%3E%3Ccircle cx='180' cy='180' r='40' fill='%2360a5fa' opacity='0.35'/%3E%3Ccircle cx='460' cy='200' r='40' fill='%2334d399' opacity='0.35'/%3E%3Cpath d='M180 180l60 30-60 30z' fill='%2360a5fa'/%3E%3Cpath d='M460 200l-60 30v-60z' fill='%2334d399'/%3E%3C/svg%3E" alt="专题《双视角》封面：两块画面并置的对话式剪辑结构示意" width="640" height="400">
+        <span class="status">已完结 · 共 6 集</span>
+        <h3>双视角</h3>
+        <p class="muted" style="font-size:13px">同一件事，拍两遍。创作者与拍摄对象各自拿起机器，互相讲述。</p>
+        <ul>
+          <li>《被拍摄的人》导演与主角互换身份</li>
+          <li>《两条回家的路》城乡往返的双线叙事</li>
+          <li>《剪辑台上的一百个夜晚》幕后纪实</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Crect width='640' height='400' fill='%23161d2b'/%3E%3Crect x='80' y='80' width='480' height='240' rx='16' fill='%230e1624' stroke='%23304a68'/%3E%3Crect x='110' y='300' width='70' height='20' rx='6' fill='%2334d399'/%3E%3Crect x='200' y='300' width='110' height='20' rx='6' fill='%232c4a63'/%3E%3Crect x='330' y='300' width='90' height='20' rx='6' fill='%232c4a63'/%3E%3Crect x='110' y='120' width='300' height='14' rx='7' fill='%2360a5fa' opacity='0.8'/%3E%3Crect x='110' y='152' width='220' height='10' rx='5' fill='%23304a68'/%3E%3Crect x='110' y='176' width='260' height='10' rx='5' fill='%23304a68'/%3E%3Crect x='110' y='200' width='180' height='10' rx='5' fill='%23304a68'/%3E%3C/svg%3E" alt="专题《第一次拍片》封面：分镜表格与拍摄清单界面" width="640" height="400">
+        <span class="status">长期征集中</span>
+        <h3>第一次拍片</h3>
+        <p class="muted" style="font-size:13px">给新人的专题入口：不讲天赋，只讲第一步怎么迈出去。</p>
+        <ul>
+          <li>用手机拍出第一支三分钟短片</li>
+          <li>找第一位愿意出镜的陌生人</li>
+          <li>如何把素材剪成能看懂的故事</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section class="wrap h2-wrap" id="analysis">
+    <h2>关键词解析 <small>BRAND INSIGHT</small></h2>
+    <div class="analysis">
+      <p>在中国青年gay打桩官方网站的品牌语境里，我们更愿意把“打桩”理解成一种创作方法：先在一个具体的位置上，稳稳地向下扎根，再把内容一层层垒起来。影像是浮动的，但打动人的影像背后往往有一个不浮动的基础——真实的场景、真实的人、真实的等待时间。本栏目从内容平台的角度，拆解这一关键词所承载的行业观察与创作方法论，帮助创作者理解这个垂直领域里，什么值得被拍摄，以及怎样拍摄才能被长期看见。</p>
+
+      <h3>一、位置感：从“想拍什么”到“站在哪里拍”</h3>
+      <p>很多新人创作者的第一个问题是设备，第二个问题是选题，但真正决定作品质感的往往是第三个问题：你站在哪里。青年影像的魅力，不在于跑到多远的地方，而在于你是否真的站在某个具体的生活切面上。清晨五点半的早餐铺、下班后还亮着灯的社区活动室、出租屋里堆着三脚架的角落，这些位置本身就带着信息。中国青年gay打桩在近三年的选题数据里发现，固定机位长期蹲守的作品，其完播率明显高于频繁切换场景的作品。因为观众需要的不是风景的堆叠，而是一个可以停留的坐标。当一个创作者持续在同一位置打桩，观众会逐渐记住他的视角，这就是个人品牌最原始的形态。</p>
+
+      <h3>二、节奏：打桩不是猛砸，是有间隔的持续</h3>
+      <p>内容生态里最容易犯的错误，是把更新频率当成唯一指标。我们看到不少创作者在两周内连更十条，随后消失三个月。相比之下，稳定每周一条、持续一年的人，粉丝增长曲线更平缓也更扎实。打桩的动作是有节奏的：抬起来，落下去，再抬起来。对创作者而言，这个节奏意味着给自己留下观察、准备和复盘的时间；对平台而言，意味着推荐机制更需要奖励“持续”而非“爆发”。因此，我们为持续更新半年以上的创作者设置了稳定创作者标识，在专题页与榜单中给予长期可见的位置。行业观察显示，具备稳定更新习惯的账号，其商业合作的履约率也更高，这是内容行业里少见的、努力与回报方向一致的部分。</p>
+
+      <h3>三、地基：真实性与正版内容才是长期资产</h3>
+      <p>打桩的另一层含义是地基。影像作品的地基由两件事构成：真实与正版。真实要求创作者不虚构人物处境、不为了煽情篡改对话；正版要求音乐、字体、素材、片段的使用都有明确来源。一个平台的品质与口碑，最终取决于它是否守住了这两条线。我们建立了素材授权自查清单、原创声明机制与举报反馈通道，也定期公开处理结果。对创作者来说，正版不是束缚，而是让作品可以被安全地传播、被品牌方放心地采用。深耕垂直领域多年的经验告诉我们，用户首选的内容平台从来不是最热闹的那个，而是最值得信赖的那个。社会责任在这里不是一句口号，而是每一条上传内容背后的确认动作。</p>
+
+      <h3>四、向上去：从个人记录到内容生态</h3>
+      <p>当越来越多的创作者都在自己的位置上打桩，整个内容生态就有了厚度。我们理解的社区不是流量池，而是彼此能看见对方工作的地方。评论区里一句具体的建议，一条选题下的互相补充，一次比赛中的交叉评审，都比空洞的赞美更有价值。我们鼓励创作者上传完整作品、下载素材清单、撰写创作攻略，也支持观众投票选出月度作品，报名参与线下放映与公开评审。创新往往发生在交流的缝隙里：一位拍城市夜行的作者，和一位拍手作工序的作者，在一次联合作业里找到了共同的镜头语言。成长与陪伴因此成为平台的关键词——不是平台陪伴用户，而是大家彼此陪伴，把一件件小事做久。</p>
+    </div>
+  </section>
+
+  <!-- 作者矩阵 -->
+  <section class="wrap h2-wrap" id="authors">
+    <h2>创作者矩阵 <small>CREATORS</small></h2>
+    <p class="lead">中国青年gay打桩的创作者来自不同城市与行业，他们用持续的拍摄，共同构成这个平台真实的底色。</p>
+    <div class="author-grid">
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#34d399,#0ea5e9)">夜</div>
+        <div>
+          <div class="name">夜航船 <em>签约创作者</em></div>
+          <div class="field">城市探索 · 纪实摄影</div>
+          <p>常驻南方城市，习惯在凌晨出门，用固定机位等一段光。代表作《凌晨四点》系列，偏爱长镜头与现场声，认为耐心是纪录片最重要的设备。</p>
+          <div class="nums"><span>作品 <b>86</b></span><span>粉丝 <b>21.4万</b></span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#fbbf24,#f97316)">白</div>
+        <div>
+          <div class="name">白板笔记 <em>官方讲师</em></div>
+          <div class="field">教程干货 · 创作幕后</div>
+          <p>前广告公司文案，现做影像教学。擅长把复杂流程画成一张图，视频里常见白板、马克笔和自己失败的方案，被认为“讲人话”的实操派。</p>
+          <div class="nums"><span>作品 <b>124</b></span><span>粉丝 <b>33.8万</b></span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#60a5fa,#818cf8)">山</div>
+        <div>
+          <div class="name">山南 <em>特约作者</em></div>
+          <div class="field">人物访谈 · 在地文化</div>
+          <p>返乡创作者，采访对象多是县城里的手艺人与小店老板。提问细致、语速偏慢，善于在闲聊里等出一句真正的话，作品常被用作课堂案例。</p>
+          <div class="nums"><span>作品 <b>61</b></span><span>粉丝 <b>14.2万</b></span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#f472b6,#a78bfa)">慢</div>
+        <div>
+          <div class="name">慢半拍 <em>签约创作者</em></div>
+          <div class="field">治愈影像 · 生活方式</div>
+          <p>记录老城区日常与手作工序，画面安静、色调温和。坚持不用旁白，只用环境声和字幕，希望观众看完能松一口气，然后去楼下走走。</p>
+          <div class="nums"><span>作品 <b>73</b></span><span>粉丝 <b>18.6万</b></span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#22d3ee,#34d399)">镜</div>
+        <div>
+          <div class="name">镜面反射 <em>签约创作者</em></div>
+          <div class="field">实用技巧 · 设备评测</div>
+          <p>器材党出身，后来转向方法论。视频结构清晰，喜欢用对照实验说明问题，常提醒新人“先拍完，再谈好”，在评论区回复率很高。</p>
+          <div class="nums"><span>作品 <b>98</b></span><span>粉丝 <b>26.1万</b></span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#a3e635,#22c55e)">阿</div>
+        <div>
+          <div class="name">阿柘 <em>新人创作者</em></div>
+          <div class="field">日常记录 · 情感故事</div>
+          <p>大四学生，用手机拍室友和校园的四季。第一条作品只有三百播放，第二条被专题收录。她说拍片是为了给容易忘记的日子留个证据。</p>
+          <div class="nums"><span>作品 <b>19</b></span><span>粉丝 <b>3.7万</b></span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 榜单与数据 -->
+  <section class="wrap h2-wrap" id="rank">
+    <h2>榜单与口碑 <small>RANKING</small></h2>
+    <p class="lead">数据来自官方后台统计，每周一更新，仅统计正版高清作品。榜单是参考，不是标准，我们希望它帮助好内容被更多人找到。</p>
+    <div class="rank-grid">
+      <div class="rank">
+        <h3>本周热度榜 <span class="m">按播放完成度加权</span></h3>
+        <ol>
+          <li><span class="no top">1</span><div>打桩·凌晨四点<div class="bar"><i style="width:96%"></i></div></div><span class="muted">128.6万</span></li>
+          <li><span class="no top">2</span><div>六种低成本运镜<div class="bar"><i style="width:84%"></i></div></div><span class="muted">58.1万</span></li>
+          <li><span class="no">3</span><div>十分钟看懂选题流程<div class="bar"><i style="width:76%"></i></div></div><span class="muted">42.3万</span></li>
+          <li><span class="no">4</span><div>在小城市做影像<div class="bar"><i style="width:68%"></i></div></div><span class="muted">36.9万</span></li>
+          <li><span class="no">5</span><div>老城区的七天<div class="bar"><i style="width:57%"></i></div></div><span class="muted">27.4万</span></li>
+        </ol>
+      </div>
+      <div class="rank">
+        <h3>新人榜 <span class="m">入驻 90 天内</span></h3>
+        <ol>
+          <li><span class="no top">1</span><div>阿柘 · 校园四季记录<div class="bar"><i style="width:92%"></i></div></div><span class="muted">3.7万</span></li>
+          <li><span class="no top">2</span><div>小满 · 菜市场的一百种声音<div class="bar"><i style="width:81%"></i></div></div><span class="muted">2.9万</span></li>
+          <li><span class="no">3</span><div>迟迟 · 出租屋改造实录<div class="bar"><i style="width:70%"></i></div></div><span class="muted">2.1万</span></li>
+          <li><span class="no">4</span><div>老唐 · 修表摊的下午<div class="bar"><i style="width:64%"></i></div></div><span class="muted">1.6万</span></li>
+          <li><span class="no">5</span><div>林间 · 跑步与呼吸<div class="bar"><i style="width:53%"></i></div></div><span class="muted">1.2万</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section class="wrap h2-wrap" id="reviews">
+    <h2>用户口碑 <small>COMMUNITY VOICES</small></h2>
+    <div class="quotes">
+      <div class="quote">
+        <p>“第一次在打桩上传作品，是被朋友推荐的。最意外的是评论区真的有人给具体建议，而不是只发‘好棒’，对新人来说这点很难得。”</p>
+        <div class="from"><span>阿柘 · 新人创作者</span><span>2026-11-18</span></div>
+      </div>
+      <div class="quote">
+        <p>“作为广告方，我们最看重素材授权是否清楚。这里的正版声明和授权清单写得很细，走流程省了很多沟通成本。”</p>
+        <div class="from"><span>某品牌内容负责人 · 企业用户</span><span>2026-11-12</span></div>
+      </div>
+      <div class="quote">
+        <p>“教程区几乎是我的自学习惯入口。白板笔记那期讲被否掉的三个方案，我反复看了四遍，比只看成功案例有用得多。”</p>
+        <div class="from"><span>在校学生 · 观众</span><span>2026-11-05</span></div>
+      </div>
+      <div class="quote">
+        <p>“凌晨四点那支片子我在地铁上看哭了。没有煽情音乐，就是扫地的声音和天慢慢亮起来，很真实。”</p>
+        <div class="from"><span>通勤观众</span><span>2026-10-30</span></div>
+      </div>
+      <div class="quote">
+        <p>“专题企划的结构很用心，三集连着看下来像一本书。希望以后能出合集下载，方便做线下放映。”</p>
+        <div class="from"><span>高校影像社 · 社团成员</span><span>2026-10-24</span></div>
+      </div>
+      <div class="quote">
+        <p>“提个小意见：搜索有时候找不到人，只能按作品名搜。整体体验还是挺好的，页面干净，播放很流畅。”</p>
+        <div class="from"><span>老用户 · 三年</span><span>2026-10-15</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + 合作 + FAQ -->
+  <section class="wrap h2-wrap" id="news">
+    <h2>企业动态 <small>NEWSROOM</small></h2>
+    <ul class="news">
+      <li>
+        <div class="date">2026-11-28</div>
+        <h3>创作者扶持计划第 3 期开启报名</h3>
+        <p>面向入驻不满一年的青年创作者，提供拍摄基金、导师辅导与专题曝光位，报名截止 12 月 20 日。</p>
+      </li>
+      <li>
+        <div class="date">2026-11-20</div>
+        <h3>正版素材库扩充至 2,400 条</h3>
+        <p>新增环境声、城市空镜与字体授权说明，所有素材可在下载页查看使用范围，支持商用查询。</p>
+      </li>
+      <li>
+        <div class="date">2026-11-10</div>
+        <h3>《打桩·第一季》线下放映完成第三站</h3>
+        <p>与本地影像社联合举办，现场投票选出最受观众欢迎的一集，主创到场交流剪辑取舍。</p>
+      </li>
+      <li>
+        <div class="date">2026-10-31</div>
+        <h3>举报处理月度公示上线</h3>
+        <p>每月公开内容处理数量与类型，接受社区监督，持续完善值得信赖的内容环境。</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="wrap h2-wrap" id="partners">
+    <h2>合作品牌 <small>PARTNERS</small></h2>
+    <p class="lead">我们与机构、品牌和高校影像社团保持长期合作，共同推动青年影像的原创与正版化。</p>
+    <div class="partners">
+      <span>城市影像档案馆</span>
+      <span>南方高校影像联盟</span>
+      <span>拾光器材</span>
+      <span>在地放映计划</span>
+      <span>青年创作基金</span>
+      <span>旧厂房艺术空间</span>
+    </div>
+  </section>
+
+  <section class="wrap h2-wrap" id="faq">
+    <h2>帮助与联系 <small>FAQ</small></h2>
+    <div class="faq">
+      <details>
+        <summary>如何向中国青年gay打桩官方网站投稿？</summary>
+        <p>点击页面右上角或联系区的“投稿入口”，填写作品名称、时长、素材授权情况与联系方式。审核周期通常为 5 个工作日，通过后会有编辑与你对接封面与简介。</p>
+      </details>
+      <details>
+        <summary>作品必须首发在平台吗？</summary>
+        <p>不强制要求首发，但参与榜单与专题评选的作品，需要在评选周期内保持平台版本为完整正版版本，且已获得音乐、字体与出镜人的授权。</p>
+      </details>
+      <details>
+        <summary>可以用平台素材做商业项目吗？</summary>
+        <p>素材库分为个人学习与商业授权两类，请以下载页标注的范围为准。涉及商业用途时，建议保留授权记录截图，便于后续核查。</p>
+      </details>
+      <details>
+        <summary>为什么我的作品没有进入推荐？</summary>
+        <p>推荐会综合完播率、互动质量与内容合规情况。画面与声音清晰、信息完整、标题与内容一致的作品更容易被看见，持续更新也会提高曝光机会。</p>
+      </details>
+      <details>
+        <summary>发现侵权或不当内容怎么办？</summary>
+        <p>每条内容页均有举报按钮，也可通过联系邮箱提交链接与说明。我们会按流程核实并在处理完成后反馈，月度公示中同步处理概况。</p>
+      </details>
+      <details>
+        <summary>是否支持线下放映与联合活动？</summary>
+        <p>支持。高校社团、独立空间与品牌方均可提交合作意向，说明场地、规模与主题，我们会提供片单建议与主创连线。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="wrap h2-wrap" id="contact">
+    <h2>投稿与联系 <small>CONTACT</small></h2>
+    <p class="lead">无论你是拍了三年的创作者，还是刚举起手机的新人，这里都欢迎你上传作品。真实、多元、有力量，是我们对内容的共同期待。</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px">
+      <button class="btn primary" id="submitBtn">打开投稿入口</button>
+      <button class="btn ghost" id="reportBtn">举报与反馈</button>
+      <button class="btn ghost" id="shareBtn2">分享给朋友</button>
+    </div>
+    <p class="muted" style="font-size:12.5px;margin-top:14px">合作邮箱：studio@dazhuang-video.cn · 工作时间：周一至周五 10:00–19:00 · 地址：城市影像园 A 座 3 层</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="margin-bottom:10px"><span class="mark">桩</span><span>打桩影像<span class="sub">DZ VIDEO</span></span></div>
+        <p>中国青年gay打桩官方网站，专注青年原创影像的内容平台。深耕垂直领域，持续运营高品质内容生态，与创作者一起成长。</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <a href="#videos">视频精选</a>
+        <a href="#topics">专题企划</a>
+        <a href="#rank">榜单与口碑</a>
+        <a href="#analysis">关键词解析</a>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#contact">投稿入口</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="#news">企业动态</a>
+        <a href="#partners">合作品牌</a>
+        <a href="#contact">联系我们</a>
+        <p>正版高清 · 原创出品</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 打桩影像（中国青年gay打桩）版权所有 · 持续运营中</span>
+      <span>备案号：某ICP备2026000000号-1 · 内容均为正版授权</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">填写作品信息，我们会尽快与你联系。</p>
+    <div id="modalFields">
+      <input type="text" placeholder="作品名称" id="f1">
+      <textarea placeholder="一句话介绍你的作品（题材、时长、授权情况）" id="f2"></textarea>
+    </div>
+    <button class="btn primary" id="modalOk">提交</button>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var tTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tTimer);tTimer=setTimeout(function(){toast.classList.remove('show')},2000);
+  }
+
+  // 移动端导航
+  var burger=document.getElementById('burger'),mnav=document.getElementById('mobileNav');
+  burger.addEventListener('click',function(){mnav.classList.toggle('open');});
+  mnav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mnav.classList.remove('open')})});
+
+  // 搜索反馈
+  var input=document.getElementById('searchInput'),tip=document.getElementById('searchTip');
+  var pool=['打桩·凌晨四点','六种低成本运镜','白板笔记','山南 人物访谈','专题：双视角','创作者扶持计划','正版素材库','新人榜'];
+  input.addEventListener('input',function(){
+    var v=input.value.trim();
+    if(!v){tip.classList.remove('show');return;}
+    var hits=pool.filter(function(x){return x.indexOf(v)>-1});
+    if(!hits.length){hits=['暂无匹配，试试“打桩”“运镜”“访谈”'];}
+    tip.innerHTML=hits.slice(0,5).map(function(x){return '<p>'+x+'</p>'}).join('');
+    tip.classList.add('show');
+  });
+  document.addEventListener('click',function(e){
+    if(!tip.contains(e.target)&&e.target!==input){tip.classList.remove('show');}
+  });
+  input.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){showToast('已按“'+input.value.trim()+'”为你筛选内容');}
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('[data-like]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var on=b.classList.toggle('on');
+      var m=b.textContent.match(/\d+/);
+      if(on){b.textContent='♥ 已点赞';showToast('点赞成功');}
+      else{b.textContent='♡ 点赞';}
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var on=b.classList.toggle('on');
+      if(on){b.textContent='★ 已收藏';showToast('已加入收藏夹');}
+      else{b.textContent='☆ 收藏';}
+    });
+  });
+
+  // 弹窗
+  var mask=document.getElementById('modalMask'),mt=document.getElementById('modalTitle'),md=document.getElementById('modalDesc'),mf=document.getElementById('modalFields'),ok=document.getElementById('modalOk');
+  var mode='submit';
+  function openModal(type){
+    mode=type;mask.classList.add('show');
+    if(type==='submit'){mt.textContent='投稿入口';md.textContent='填写作品信息，编辑会在 5 个工作日内回复。';mf.style.display='block';}
+    else{mt.textContent='举报与反馈';md.textContent='请描述问题内容，我们会在核实后处理并反馈结果。';mf.style.display='block';}
+    document.getElementById('f1').value='';document.getElementById('f2').value='';
+  }
+  function closeModal(){mask.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  ok.addEventListener('click',function(){
+    closeModal();
+    showToast(mode==='submit'?'提交成功，感谢你的投稿':'反馈已收到，我们会尽快核实');
+  });
+  document.getElementById('submitBtn').addEventListener('click',function(){openModal('submit')});
+  document.getElementById('reportBtn').addEventListener('click',function(){openModal('report')});
+  document.querySelectorAll('[data-comment]').forEach(function(b){
+    b.addEventListener('click',function(){showToast('评论区已为你展开（演示）')});
+  });
+
+  // 复制链接
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var url='https://dazhuang-video.cn';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制')}).catch(function(){showToast('复制失败，请手动复制')});
+      }else{showToast('链接已复制（演示）');}
+    });
+  });
+
+  // 分享
+  function shareTip(){showToast('已生成分享卡片，可发送至微信 / 微博 / QQ')}
+  document.getElementById('shareBtn').addEventListener('click',shareTip);
+  document.getElementById('shareBtn2').addEventListener('click',shareTip);
+
+  // 数字滚动
+  var done=false;
+  function runCount(){
+    if(done)return;done=true;
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var target=parseInt(el.getAttribute('data-count'),10);
+      var suffix=el.textContent.replace(/[\d,]/g,'');
+      var start=0,dur=900,t0=performance.now();
+      function step(t){
+        var p=Math.min((t-t0)/dur,1);
+        var v=Math.floor(start+(target-start)*(1-Math.pow(1-p,3)));
+        el.textContent=v.toLocaleString('en-US')+suffix;
+        if(p<1)requestAnimationFrame(step);
+        else el.textContent=target.toLocaleString('en-US')+suffix;
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  var hero=document.querySelector('.stats');
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)runCount()})},{threshold:.4}).observe(hero);
+  }else{runCount();}
+
+  // 回到顶部
+  var top=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>600)top.classList.add('show');else top.classList.remove('show');
+  });
+  top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+})();
+</script>
+</body>
+  </html>
